@@ -86,7 +86,7 @@ int32_t chat_shim_templates_get_caps(
 
 // ── applying a template ─────────────────────────────────────────────────────
 
-// Mirrors `common_chat_tool_choice`.
+// Mirrors `common_chat_tool_choice_mode`.
 enum chat_shim_tool_choice {
     CHAT_SHIM_TOOL_CHOICE_AUTO     = 0,
     CHAT_SHIM_TOOL_CHOICE_REQUIRED = 1,
